@@ -1,0 +1,265 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#1e293b;
+}
+
+.content{
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+.page-header{
+    margin-bottom:30px;
+}
+
+.page-header h2{
+    font-size:30px;
+    font-weight:700;
+    margin-bottom:6px;
+}
+
+.page-header p{
+    color:#64748b;
+    font-size:14px;
+}
+
+.table-wrapper{
+    width:100%;
+    background:white;
+    border-radius:26px;
+    padding:22px;
+    box-shadow:0 4px 14px rgba(0,0,0,.05);
+    overflow-x:auto;
+    overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+}
+
+.table-wrapper::-webkit-scrollbar{
+    height:8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb{
+    background:#cbd5e1;
+    border-radius:999px;
+}
+
+table{
+    width:100%;
+    min-width:820px;
+    border-collapse:collapse;
+    table-layout:auto;
+}
+
+table th{
+    background:#1e53bb;
+    color:white;
+    padding:14px 18px;
+    font-size:13px;
+    font-weight:600;
+    text-align:left;
+    white-space:nowrap;
+}
+
+table td{
+    padding:14px 18px;
+    border-bottom:1px solid #eef2f7;
+    font-size:13px;
+    white-space:nowrap;
+    vertical-align:middle;
+}
+
+table tbody tr:hover{
+    background:#f8fbff;
+}
+
+table th:nth-child(1),
+table td:nth-child(1){
+    width:60px;
+    text-align:center;
+}
+
+table th:nth-child(2),
+table td:nth-child(2){
+    min-width:280px;
+    width:auto;
+    text-align:left;
+    padding-right:34px;
+}
+
+.nama{
+    font-weight:600;
+    text-align:left;
+    white-space:nowrap;
+}
+
+table th:nth-child(3),
+table td:nth-child(3){
+    min-width:120px;
+    width:120px;
+}
+
+table th:nth-child(4),
+table td:nth-child(4){
+    min-width:135px;
+    width:135px;
+}
+
+table th:nth-child(5),
+table td:nth-child(5){
+    min-width:115px;
+    width:115px;
+    max-width:115px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+table th:nth-child(6),
+table td:nth-child(6){
+    min-width:130px;
+    width:130px;
+}
+
+.badge{
+    padding:7px 11px;
+    border-radius:999px;
+    font-size:12px;
+    font-weight:600;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+}
+
+.badge.aktif{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+.badge.nonaktif{
+    background:#fee2e2;
+    color:#b91c1c;
+}
+
+.belum{
+    color:#ef4444;
+    font-weight:500;
+}
+
+@media(max-width:992px){
+    .content{
+        padding:22px;
+    }
+
+    table{
+        min-width:760px;
+    }
+
+    table th,
+    table td{
+        padding:12px 14px;
+        font-size:12px;
+    }
+
+    table th:nth-child(2),
+    table td:nth-child(2){
+        min-width:260px;
+        padding-right:30px;
+    }
+}
+
+@media(max-width:768px){
+    .content{
+        padding:16px;
+    }
+
+    .page-header{
+        margin-bottom:22px;
+    }
+
+    .page-header h2{
+        font-size:24px;
+    }
+
+    .page-header p{
+        font-size:12px;
+    }
+
+    .table-wrapper{
+        padding:12px;
+        border-radius:18px;
+    }
+
+    table{
+        min-width:720px;
+    }
+
+    table th,
+    table td{
+        padding:10px 12px;
+        font-size:11px;
+    }
+
+    table th:nth-child(2),
+    table td:nth-child(2){
+        min-width:250px;
+        padding-right:28px;
+    }
+
+    table th:nth-child(5),
+    table td:nth-child(5){
+        min-width:95px;
+        width:95px;
+        max-width:95px;
+    }
+
+    .badge{
+        font-size:10px;
+        padding:6px 9px;
+    }
+}
+
+@media(max-width:480px){
+    .content{
+        padding:12px;
+    }
+
+    .table-wrapper{
+        padding:10px;
+    }
+
+    table{
+        min-width:680px;
+    }
+
+    table th,
+    table td{
+        font-size:10px;
+        padding:9px 10px;
+    }
+
+    table th:nth-child(2),
+    table td:nth-child(2){
+        min-width:230px;
+        padding-right:26px;
+    }
+
+    table th:nth-child(5),
+    table td:nth-child(5){
+        min-width:82px;
+        width:82px;
+        max-width:82px;
+    }
+
+    .badge{
+        font-size:9px;
+        padding:5px 8px;
+        gap:4px;
+    }
+}

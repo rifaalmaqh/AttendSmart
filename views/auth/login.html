@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AttendSmart - Login</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link rel="icon" type="image/png" href="../../public/img/favicon.png">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background-blur"></div>
+
+<div class="login-container">
+
+    <!-- LEFT -->
+
+    <div class="login-left">
+
+        <div class="form-wrapper">
+
+            <h1>Log In</h1>
+
+            <p class="subtitle">
+                Welcome back to AttendSmart
+            </p>
+
+            <form action="../../app/controllers/login.php"
+            method="POST">
+
+                <div class="input-group">
+
+                    <i class="bi bi-person-badge"></i>
+
+                    <input type="text"
+                    name="username"
+                    placeholder="Username"
+                    required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <i class="bi bi-envelope"></i>
+
+                    <input type="email"
+                    name="email"
+                    placeholder="Email"
+                    required>
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-group password-group">
+
+                    <i class="bi bi-lock"></i>
+
+                    <input type="password"
+                    name="password"
+                    id="password"
+                    placeholder="Password"
+                    required>
+
+                    <span class="toggle-password"
+                    onclick="togglePassword()">
+
+                        <i class="bi bi-eye"></i>
+
+                    </span>
+
+                </div>
+
+                <button type="submit" class="btn-login">
+                    Log In
+                </button>
+
+                <p class="login-link">
+
+                    Don't have an account yet?
+
+                    <a href="register.html">
+                        Sign Up
+                    </a>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="login-right">
+
+        <img src="../../public/img/abstract.png"
+        class="abstract-bg"
+        alt="Abstract">
+
+        <div class="right-content">
+
+            <img src="../../public/img/logolatar1.png"
+            class="logo-center"
+            alt="Logo">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function togglePassword(){
+
+    const input = document.getElementById("password");
+    const icon = document.querySelector(".toggle-password i");
+
+    if(input.type === "password"){
+
+        input.type = "text";
+
+        icon.classList.remove("bi-eye");
+        icon.classList.add("bi-eye-slash");
+
+    }else{
+
+        input.type = "password";
+
+        icon.classList.remove("bi-eye-slash");
+        icon.classList.add("bi-eye");
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

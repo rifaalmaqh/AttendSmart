@@ -1,0 +1,268 @@
+/* RESET */
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:'Poppins','Segoe UI',sans-serif;
+    background:#f4f6f9;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    margin-left:250px;
+    padding:20px 30px;
+}
+
+/* WRAPPER */
+.content{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* TITLE */
+h2{
+    margin-bottom:18px;
+    font-weight:600;
+    font-size:20px;
+}
+
+/* ALERT */
+.alert{
+    padding:12px;
+    margin-bottom:20px;
+    border-radius:8px;
+}
+
+.success{
+    background:#e6f7ec;
+    color:#1f7a4d;
+}
+
+/* =========================
+BUTTON TAMBAH
+========================= */
+
+.btn-tambah{
+    background:#3b82f6;
+    color:white;
+    padding:9px 14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:15px;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+
+    font-size:13px;
+    width:auto;
+}
+
+.btn-tambah:hover{
+    background:#2563eb;
+}
+
+/* =========================
+TABLE WRAPPER (FIX UTAMA)
+========================= */
+
+.table-container{
+    background:white;
+    padding:14px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.05);
+
+    overflow-x:auto; /* scroll hanya tabel */
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+
+    min-width:700px; /* biar ga hancur */
+}
+
+/* HEADER */
+th{
+    background:#1e53bb;
+    color:white;
+    padding:10px;
+    font-size:12px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+/* CELL */
+td{
+    padding:10px;
+    font-size:12px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+    white-space:nowrap;
+}
+
+/* =========================
+KOLOM NAMA (BIAR NGGAK LEBAR)
+========================= */
+
+td.nama{
+    max-width:120px;
+    text-align:left;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+}
+
+/* STRIPED */
+tr:nth-child(even){
+    background:#f9fafb;
+}
+
+/* HOVER */
+tr:hover{
+    background:#eef4ff;
+}
+
+/* =========================
+ACTION BUTTON DESKTOP
+========================= */
+
+.edit{
+    background:#f59e0b;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.hapus{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+/* =========================
+MODAL
+========================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.modal-content{
+    background:white;
+    padding:20px;
+    width:350px;
+    border-radius:14px;
+}
+
+/* INPUT */
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0 12px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    font-size:13px;
+}
+
+/* BUTTON FORM */
+.btn-simpan{
+    background:#22c55e;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:6px;
+    cursor:pointer;
+    width:100%;
+}
+
+.btn-batal{
+    background:#9ca3af;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:6px;
+    cursor:pointer;
+    width:100%;
+    margin-top:8px;
+}
+
+/* =========================
+RESPONSIVE FIX (HP)
+========================= */
+
+@media(max-width:768px){
+
+    .main-content{
+        margin-left:0;
+        padding:12px;
+    }
+
+    table{
+        min-width:650px;
+    }
+
+    th,td{
+        font-size:11px;
+        padding:8px;
+    }
+
+    /* tombol tambah full biar gampang klik */
+    .btn-tambah{
+        justify-content:center;
+    }
+
+    /* ACTION jadi icon */
+    .edit,.hapus{
+        width:28px;
+        height:28px;
+        padding:0;
+        border-radius:50%;
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        font-size:12px;
+    }
+}
+
+/* HP kecil */
+@media(max-width:480px){
+
+    table{
+        min-width:580px;
+    }
+
+    th,td{
+        font-size:10px;
+        padding:6px;
+    }
+
+    td.nama{
+        max-width:90px;
+    }
+
+    .modal-content{
+        width:90%;
+    }
+}
